@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+<style>
+       body {
+            background-image: url("img/bg.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            min-height: 100%;
+        }
+
+     .section1 {
+            background-color: #222;
+            color: white;
+            padding: 70px 20px;
+            text-align: center;
+        }
+    
+</style>
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top p-3">
+        <div class=" container">
+            <a href="#" class="navbar-brand text-light" style="font-family: Georgia, 'Times New Roman', Times, serif;">Guitar Center</a>
+            <div class="navbar-nav">
+                <a href="#home" class="nav-link" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Home</a>
+                <a href="#produktet" class="nav-link" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Produktet</a>
+                <a href="academy.html" class="nav-link" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Guitar Academy</a>
+                <a href="#kontakti" class="nav-link" style="font-family: Verdana, Geneva, Tahoma, sans-serif;">Kontakti</a>
+            </div>
+        </div>
+     </nav>
+
+      <section class="section1" id="home">
+    <div class="container">
+        <h1>Miresevini ne Guitar Center!</h1>
+
+        <p class="lead">
+            Zbulo boten e muzikes me kitarat tona.
+        </p>
+
+        <h4 class="text-light fst-italic">(Produktet te ndara ne Kitare dhe Amplifikator!)</h2>
+        <p class="text-info">Shiko produktet</p>
+
+    </div>
+    </section>
+
+<!-- Kitarat -->
+    
+<section class="container my-5" id="produktet">
+
+    <h2 class="text-center text-light mb-4">Kitarat Tona</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?w=600"
+                     class="card-img-top" alt="Kitare elektrike" width="500px" height="450px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Kitare Elektrike</h5>
+                    <p class="card-text">Kitare elektrike per muzike moderne.</p>
+                    <h5 class="text-success">250$</h5>
+
+                    <button class="btn btn-primary"
+                        data-bs-toggle="modal"
+                        data-bs-target="#porositModal"
+                        onclick="zgjedhProdukt('Kitare Elektrike', '250€')">
+                        Porosit
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+
+                <img src="img/img1.jpg"
+                     class="card-img-top" alt="Kitare akustike" width="500px" height="450px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Kitare Akustike</h5>
+                    <p class="card-text">Kitare akustike per muzike te qete dhe te bukur.</p>
+                    <h5 class="text-success">350$</h5>
+
+                    <button class="btn btn-primary"
+                        data-bs-toggle="modal"
+                        data-bs-target="#porositModal"
+                        onclick="zgjedhProdukt('Kitare Akustike', '350€')">
+                        Porosit
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card">
+
+                <img src="img/img2.jpg"
+                     class="card-img-top" alt="Kitare klasike" width="500px" height="450px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Kitare Klasike</h5>
+                    <p class="card-text">Kitare klasike per muzike klasike me qendrim serioz.</p>
+                    <h5 class="text-success">150$</h5>
+
+                    <button class="btn btn-primary"
+                        data-bs-toggle="modal"
+                        data-bs-target="#porositModal"
+                        onclick="zgjedhProdukt('Kitare Klasike', '150€')">
+                        Porosit
+                    </button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Modal kitare-->
+<div class="modal" id="porositModal">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Porosit Kitaren Tende</h5>
+
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal">
+                </button>
+            </div>
+
+            <div class="modal-body">
+
+                <form id="porosiaForm">
+
+                    <div class="mb-3">
+                        <label class="form-label">Emri dhe Mbiemri</label>
+                        <input type="text" class="form-control"
+                            placeholder="Shkruani emrin tuaj" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control"
+                            placeholder="Shkruani email-in tuaj" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Numri i telefonit</label>
+                        <input type="tel" class="form-control"
+                            placeholder="Shkruani numrin tuaj" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Adresa</label>
+                        <input type="text" class="form-control"
+                            placeholder="Shkruani adresen tuaj" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Produkti</label>
+                        <input type="text" class="form-control"
+                            id="produkti" readonly>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Cmimi</label>
+                        <input type="text" class="form-control"
+                            id="cmimi" readonly>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Metoda e pageses</label>
+
+                        <select class="form-select" required>
+                            <option value="">Zgjedh pagesen</option>
+                            <option>Cash</option>
+                            <option>Karte bankare</option>
+                        </select>
+                    </div>
+
+                    <div class="text-center">
+                    <button type="submit"class="btn btn-primary">
+                        Dergo
+                    </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+    <!-- Amplifikatoret --> 
+
+     <section class="container my-5" id="produktet">
+
+    <h2 class="text-center text-light mb-4">Amplifikatoret Tane</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card">
+
+                <img src="img/amp1.jpg" class="card-img-top" alt="amp1" width="450px" height="350px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Amplifikator Fender</h5>
+                    <p class="card-text">
+                        Beni kitaren tuaj te shndrit me Fender
+                    </p>
+                    <h5 class="text-success">250$</h5>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal" data-bs-target="#amps" onclick="zgjedhAmp('Fender','250$')">
+                        Porosit
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card">
+
+                <img src="img/amp2pg.jpg" class="card-img-top" alt="amp2" width="450px" height="350px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Amplifikator Marshall</h5>
+                    <p class="card-text">
+                        Beni kitaren tuaj te shndrit me Marshall
+                    </p>
+                    <h5 class="text-success">350$</h5>
+                    <button class="btn btn-primary"
+                    data-bs-toggle="modal" data-bs-target="#amps" onclick="zgjedhAmp('Marshall','350$')">
+                        Porosit
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+         <div class="col-md-4">
+            <div class="card">
+
+                <img src="img/amp3.jpg" class="card-img-top" alt="amp3" width="450px" height="350px">
+
+                <div class="card-body text-center">
+                    <h5 class="card-title">Amplifikator Blackstar</h5>
+                    <p class="card-text">
+                        Beni kitaren tuaj te shndrit me Blackstar
+                    </p>
+                    <h5 class="text-success">150$</h5>
+                    <button class="btn btn-primary"
+                    data-bs-toggle="modal" data-bs-target="#amps" onclick="zgjedhAmp('Blackstar','150$')">
+                        Porosit
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+ </section>
+ <!-- Modal amp -->
+  
+ <div class="modal" id="amps">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content"> 
+
+            <div class="modal-header">
+                <h5>Porosit Amplifikatorin e preferuar</h5>
+
+                <button class="btn btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <form id="porosiaAmp">
+                    <label for="" class="form-label">Emri dhe Mbiemri:</label>
+                    <input type="text" class="form-control" placeholder="Sheno.." required>
+
+                    <label for="" class="form-label">Password:</label>
+                    <input type="password" class="form-control" placeholder="Password" required>
+
+                    <label for="" class="form-label">Numri iTelefoni:</label>
+                    <input type="tel" class="form-control" placeholder="+383">
+
+                    <label class="form-label">Adresa:</label>
+                    <input type="text" class="form-control" placeholder="Shkruani adresen tuaj">
+
+                    <label class="form-label">Produkti</label>
+                        <input type="text" class="form-control"id="ampi" readonly>
+
+
+                    <label for="" class="form-label">Cmimi</label>
+                    <input type="text" name="" class="form-control" id="ampcmimi" readonly>
+
+                    <div class="text-center mt-2">
+                    <button type="submit"
+                        class="btn btn-primary">
+                        Dergo
+                    </button>
+                    </div>
+
+                </form>
+            </div>
+            
+        </div>
+
+    </div>
+
+ </div>
+
+
+
+ <section class="container my-5" id="kontakti">
+
+    <h2 class="text-center mb-4 text-light">Na Kontaktoni</h2>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <form class="bg-white p-4 rounded" id="kontaktiForm">
+
+                <div class="mb-3">
+                    <label class="form-label">Emri dhe Mbiemri</label>
+                    <input type="text" class="form-control"
+                           placeholder="Shkruaj emrin" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control"
+                           placeholder="Shkruaj email-in" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Produkti</label>
+                    <select class="form-select">
+                        <option>Zgjedh kitarën</option>
+                        <option>Kitarë Elektrike</option>
+                        <option>Kitarë Akustike</option>
+                        <option>Kitarë Klasike</option>
+                    </select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Telefoni</label>
+                    <input type="tel" class="form-control"
+                           placeholder="Shkruaj numrin e telefonit" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Mesazhi</label>
+                    <textarea class="form-control" rows="4"
+                              placeholder="Shkruaj mesazhin..." required></textarea>
+                </div>
+
+                <div class="text-center">
+                <button type="submit" class="btn btn-primary">
+                    Dergo Mesazhin
+                </button>
+                </div>
+
+                <div id="mesazhiSukses" class="alert alert-success mt-4 text-center d-none shadow">
+
+                <h5 class="fw-bold">
+                    Perfunduar me sukses!
+                </h5>
+
+                <p>
+                    Mesazhi dhe porosia juaj u përfunduan me sukses!
+                    Ju lutem prisni, së shpejti do të kontaktoheni për porosinë tuaj.
+                </p>
+
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</section>
+
+ <footer class="container-fluid text-center bg-primary text-light p-2 mt-5">
+
+    <div class="mt-3 border rounded">
+        <h4 class="alert alert-primary">Informacionet tona:</h4>
+        <p>Prishtine,Kosove</p>
+        <p>+383 44 123 123</p>              
+        <p>info@gmail.com</p>
+        <p>Cdo dite prej ores 08:00-22.00</p>
+    </div>
+
+    <h4>Guitar Center</h4>
+
+    <p>Dashuria për muzikën fillon këtu!</p>
+
+    <p class="mt-3">
+        © 2026 Guitar Center | Të gjitha të drejtat e rezervuara.
+    </p>
+
+      <div class="mb-2">
+    <a href="https://www.facebook.com/faqja-juaj"
+       target="_blank" rel="noopener noreferrer"
+       class="text-light fs-3 mx-2" aria-label="Facebook">
+        <i class="bi bi-facebook"></i>
+    </a>
+
+    <a href="https://www.tiktok.com/@llogaria-juaj"
+       target="_blank" rel="noopener noreferrer"
+       class="text-light fs-3 mx-2" aria-label="TikTok">
+        <i class="bi bi-tiktok"></i>
+    </a>
+
+    <a href="https://www.instagram.com/llogaria-juaj"
+       target="_blank" rel="noopener noreferrer"
+       class="text-light fs-3 mx-2" aria-label="Instagram">
+        <i class="bi bi-instagram"></i>
+    </a>
+</div>
+
+</footer>
+
+<script>
+// funksione per paraqitjen e emrit dhe cmimit te produkteve ne modal
+function zgjedhProdukt(emri, cmimi) {
+
+    document.getElementById("produkti").value = emri;
+    document.getElementById("cmimi").value = cmimi;
+
+}
+
+function zgjedhAmp(name,cost){
+
+    document.getElementById("ampi").value=name;
+    document.getElementById("ampcmimi").value=cost;
+}
+// funksionet per kalimin ne kontakt nga modalet
+document.getElementById("porosiaForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let modalElement = document.getElementById("porositModal");
+
+    modalElement.addEventListener("hidden.bs.modal", function() {
+
+        document.getElementById("kontakti").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }, { once: true });
+
+    let modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+    modal.hide();
+
+});
+
+document.getElementById("porosiaAmp").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let modalElement = document.getElementById("amps");
+
+    modalElement.addEventListener("hidden.bs.modal", function() {
+
+        document.getElementById("kontakti").scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }, { once: true });
+
+    let modal = bootstrap.Modal.getOrCreateInstance(modalElement);
+
+    modal.hide();
+
+});
+
+// kontakti
+document.getElementById("kontaktiForm").addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    let forma = this;
+    let fushat = forma.querySelectorAll("input, select, textarea");
+
+    let valid = true;
+
+    fushat.forEach(function(fusha) {
+
+        if (fusha.checkValidity()) {
+            fusha.classList.add("is-valid");
+            fusha.classList.remove("is-invalid");
+        } else {
+            fusha.classList.add("is-invalid");
+            fusha.classList.remove("is-valid");
+            valid = false;
+        }
+
+    });
+
+    if (valid) {
+
+        document.getElementById("mesazhiSukses").classList.remove("d-none");
+
+        forma.reset();
+
+        fushat.forEach(function(fusha) {
+            fusha.classList.remove("is-valid");
+            fusha.classList.remove("is-invalid");
+        });
+
+    }
+
+});
+
+</script>
+
+</body>
+</html>
